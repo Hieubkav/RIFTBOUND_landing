@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <!-- SEO Meta Tags -->
+    <title>Riftbound TCG - Game Thẻ Bài Liên Minh Huyền Thoại | Riot Games</title>
+    <meta name="description" content="Khám phá Riftbound TCG - Tựa game thẻ bài chiến thuật mới nhất từ Riot Games. Xây dựng bộ bài từ các vị tướng League of Legends yêu thích và thống trị chiến trường." />
+    <meta name="keywords" content="Riftbound, TCG, Riot Games, League of Legends, Game Thẻ Bài, Yasuo, Card Game" />
+    <meta name="author" content="Nam Daniel" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://riftbound.gg/" />
+    <meta property="og:title" content="Riftbound TCG - Huyền Thoại Trở Lại" />
+    <meta property="og:description" content="Trải nghiệm chiến thuật đỉnh cao với Riftbound TCG. Nguồn bài viết bởi Nam Daniel." />
+    <meta property="og:image" content="https://scontent.fvca1-4.fna.fbcdn.net/v/t39.30808-6/518405835_1421119985780213_8163448083237381530_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=2285d6&_nc_ohc=PBYqXNe-PAUQ7kNvwHyCSNn&_nc_oc=AdmKh-k_pwoFX4irru0EAkDy__5Gp90Yfu5u9TNcN6OJQe4rvyJneAmGvRWdKPQfc5queskvq3OWvb1yF9_T7nyx&_nc_zt=23&_nc_ht=scontent.fvca1-4.fna&_nc_gid=g_iATP5xqrUgJ5BJpjAAzw&oh=00_Afi-vQI7ns0lnhjOYMzwIFmLXae3yKJiAEkufoq7gOyGZw&oe=692705CA" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Riftbound TCG - Game Thẻ Bài Mới Từ Riot Games" />
+    <meta property="twitter:description" content="Khám phá thế giới Runeterra qua những lá bài ma thuật." />
+    <meta property="twitter:image" content="https://scontent.fvca1-4.fna.fbcdn.net/v/t39.30808-6/518405835_1421119985780213_8163448083237381530_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=2285d6&_nc_ohc=PBYqXNe-PAUQ7kNvwHyCSNn&_nc_oc=AdmKh-k_pwoFX4irru0EAkDy__5Gp90Yfu5u9TNcN6OJQe4rvyJneAmGvRWdKPQfc5queskvq3OWvb1yF9_T7nyx&_nc_zt=23&_nc_ht=scontent.fvca1-4.fna&_nc_gid=g_iATP5xqrUgJ5BJpjAAzw&oh=00_Afi-vQI7ns0lnhjOYMzwIFmLXae3yKJiAEkufoq7gOyGZw&oe=692705CA" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Only Be Vietnam Pro for better Vietnamese support -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              // Use Be Vietnam Pro for both serif and sans slots to ensure consistency with Vietnamese
+              serif: ['Be Vietnam Pro', 'sans-serif'],
+              sans: ['Be Vietnam Pro', 'sans-serif'],
+            },
+            colors: {
+              rift: {
+                950: '#05010a',
+                900: '#0f0518',
+                800: '#1a0b2e',
+                700: '#2d1b4e',
+                600: '#4c2a85',
+                500: '#7b42bc',
+                400: '#9d6be1',
+                300: '#c299fc',
+                100: '#e0cfff',
+              },
+              gold: {
+                400: '#ffd700',
+                500: '#d4af37',
+                600: '#aa8c2c',
+              },
+            },
+            animation: {
+              'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'spin-slow': 'spin 12s linear infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #05010a;
+        color: #e2e8f0;
+        overflow-x: hidden;
+        font-family: 'Be Vietnam Pro', sans-serif;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f0518;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4c2a85;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #7b42bc;
+      }
+      
+      /* 3D Transformations */
+      .perspective-1000 {
+        perspective: 1000px;
+      }
+      .perspective-2000 {
+        perspective: 2000px;
+      }
+      .preserve-3d {
+        transform-style: preserve-3d;
+      }
+      .backface-hidden {
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+      }
+      .rotate-y-180 {
+        transform: rotateY(180deg);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
