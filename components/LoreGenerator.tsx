@@ -20,7 +20,7 @@ const LoreGenerator: React.FC = () => {
   return (
     <section id="lore" className="relative py-24 bg-black border-y border-white/5 overflow-hidden">
       {/* Background Decor */}
-      <div className="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]"></div>
+      <div className="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none bg-[url('/images/patterns/stardust.png')]"></div>
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-violet-900/20 rounded-full blur-[120px]"></div>
 
       <div className="container mx-auto max-w-4xl relative z-10 px-6">

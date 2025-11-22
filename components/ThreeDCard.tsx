@@ -93,7 +93,7 @@ const ThreeDCard: React.FC<ThreeDCardProps> = ({
         <div className="absolute inset-0 rounded-2xl overflow-hidden bg-rift-950 border border-amber-900/30 backface-hidden shadow-2xl ring-1 ring-white/10">
           
           {/* Base Texture */}
-          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay pointer-events-none z-0"></div>
+          <div className="absolute inset-0 bg-[url('/images/patterns/cubes.png')] opacity-10 mix-blend-overlay pointer-events-none z-0"></div>
 
           {/* Card Image */}
           <div className={`absolute ${variant === 'full-art' ? 'inset-0' : 'top-2 left-2 right-2 bottom-[42%] rounded-xl'} overflow-hidden z-10 bg-black`}>
@@ -179,7 +179,7 @@ const ThreeDCard: React.FC<ThreeDCardProps> = ({
                {/* Rotating sheen */}
                <div className="absolute top-[-50%] left-[-50%] w-[200%] h-[200%] bg-gradient-to-r from-transparent via-white/10 to-transparent rotate-45 animate-[spin-slow_4s_linear_infinite]"></div>
                {/* Sparkle noise */}
-               <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-30 mix-blend-overlay"></div>
+               <div className="absolute inset-0 bg-[url('/images/patterns/noise.svg')] opacity-30 mix-blend-overlay"></div>
                {/* Occasional glint */}
                <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-transparent via-amber-200/10 to-transparent animate-pulse-slow"></div>
             </div>

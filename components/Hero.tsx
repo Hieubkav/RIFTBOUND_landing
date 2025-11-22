@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
         <div className="absolute bottom-[10%] left-[-10%] w-[600px] h-[600px] bg-amber-900/10 rounded-full blur-[100px] animate-float"></div>
         
         {/* Noise Texture */}
-        <div className="absolute inset-0 opacity-40 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] mix-blend-overlay"></div>
+        <div className="absolute inset-0 opacity-40 bg-[url('/images/patterns/noise.svg')] mix-blend-overlay"></div>
         
         {/* Floating Particles */}
         <div className="absolute inset-0 overflow-hidden">
@@ -200,7 +200,7 @@ const Hero: React.FC = () => {
 
               {/* Visual Side */}
               <div className="w-full md:w-1/2 p-8 flex items-center justify-center bg-gradient-to-b from-black to-rift-950 relative overflow-hidden">
-                <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20 mix-blend-overlay"></div>
+                <div className="absolute inset-0 bg-[url('/images/patterns/cubes.png')] opacity-20 mix-blend-overlay"></div>
                 <div className="w-[280px]">
                    <ThreeDCard data={selectedCard} variant="full-art" />
                 </div>
